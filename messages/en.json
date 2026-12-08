@@ -6,13 +6,13 @@
     "contact": { "label": "Contact", "url": "#contact" }
   },
   "metadata": {
-    "title": "Collaclips — Creator & Clipper Collaboration Platform",
-    "description": "Collaclips connects creators with clippers who know how to turn long videos into clips that go viral."
+    "title": "Buzzsway — Creator & Clipper Collaboration Platform",
+    "description": "Buzzsway connects creators with clippers who know how to turn long videos into clips that go viral."
   },
   "hero": {
     "badge": "Creator & clipper collaboration platform",
     "title": "From <miring>campaign</miring> videos to <miring>clips that go viral</miring>",
-    "description": "Collaclips brings brands, clippers, and creators together to power campaigns as one team. From every collaboration to the final results, everything comes together in one place",
+    "description": "Buzzsway brings brands, clippers, and creators together to power campaigns as one team. From every collaboration to the final results, everything comes together in one place",
     "ctaCreator": "I'm a Creator",
     "ctaClipper": "I'm a Clipper",
     "hint": "Move your cursor over the dots",
@@ -23,8 +23,11 @@
       { "value": 10, "suffix": "M+", "label": "Clip views" }
     ]
   },
+  "clients": {
+    "title": "Collaborated with"
+  },
   "statement": {
-    "text": "One small moment can reach thousands. Collaclips brings together those with a story and those who know how to package it",
+    "text": "One small moment can reach thousands. Buzzsway brings together those with a story and those who know how to package it",
     "hint": "Move your cursor to light it up"
   },
   "story": {
@@ -42,7 +45,7 @@
       {
         "label": "Chapter 2",
         "title": "Clippers and creators pick it up",
-        "text": "Nothing that enters Collaclips is simply left to pass by. Clippers and creators follow every second, pause at the most striking point, and then pick up that valuable moment to share it with more people",
+        "text": "Nothing that enters Buzzsway is simply left to pass by. Clippers and creators follow every second, pause at the most striking point, and then pick up that valuable moment to share it with more people",
         "meta": "Minute 47"
       },
       {
@@ -160,8 +163,8 @@
     "description": "Can't find your answer? Reach out through the contact options below.",
     "items": [
       {
-        "q": "What is Collaclips?",
-        "a": "Collaclips is a platform that connects brands with creators and clippers. Each party has a clear role and supports the others, ensuring that communication goals are met, creative control is maintained, and each role's contribution is measurable."
+        "q": "What is Buzzsway?",
+        "a": "Buzzsway is a platform that connects brands with creators and clippers. Each party has a clear role and supports the others, ensuring that communication goals are met, creative control is maintained, and each role's contribution is measurable."
       },
       {
         "q": "How do I get started?",
@@ -169,7 +172,7 @@
       },
       {
         "q": "What kind of material can be clipped?",
-        "a": "Long videos such as podcasts, live streams, tutorials, and educational content that creators share through Collaclips."
+        "a": "Long videos such as podcasts, live streams, tutorials, and educational content that creators share through Buzzsway."
       },
       {
         "q": "Do clippers need experience?",
@@ -207,20 +210,20 @@
       {
         "id": "email",
         "label": "Email",
-        "value": "contact@collaclips.com",
-        "href": "mailto:contact@collaclips.com"
+        "value": "contact@buzzsway.com",
+        "href": "mailto:contact@buzzsway.com"
       },
       {
         "id": "whatsapp",
         "label": "WhatsApp",
         "value": "+62 857-1669-8700",
-        "href": "https://wa.me/6285716698700?text=Hi%20Collaclips%2C%20I%27m%20interested%20in%20collaborating.%20Could%20you%20tell%20me%20more%3F"
+        "href": "https://wa.me/6285716698700?text=Hi%20Buzzsway%2C%20I%27m%20interested%20in%20collaborating.%20Could%20you%20tell%20me%20more%3F"
       },
       {
         "id": "instagram",
         "label": "Instagram",
-        "value": "@collaclipscom",
-        "href": "https://www.instagram.com/collaclipscom?srtk=MTBjYXd3bTZ3dXJqYQ=="
+        "value": "@buzzswaycom",
+        "href": "https://www.instagram.com/buzzswaycom?srtk=MTBjYXd3bTZ3dXJqYQ=="
       }
     ],
     "copyLabel": "Copy",
@@ -261,7 +264,7 @@
     "tagline": "A platform that connects brands with creators and clippers to run campaigns together.",
     "navTitle": "Explore",
     "contactTitle": "Contact",
-    "copyright": "© {year} Collaclips. All rights reserved.",
+    "copyright": "© {year} Buzzsway. All rights reserved.",
     "backToTop": "Back to top"
   }
 }

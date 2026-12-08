@@ -6,13 +6,13 @@
     "contact": { "label": "Kontak", "url": "#contact" }
   },
   "metadata": {
-    "title": "Collaclips — Platform Kolaborasi Creator & Clipper",
-    "description": "Collaclips mempertemukan creator dengan clipper yang jago memotong video panjang menjadi klip yang viral."
+    "title": "Buzzsway — Platform Kolaborasi Creator & Clipper",
+    "description": "Buzzsway mempertemukan creator dengan clipper yang jago memotong video panjang menjadi klip yang viral."
   },
   "hero": {
     "badge": "Platform kolaborasi creator & clipper",
     "title": "Dari video <miring>campaign</miring> jadi <miring>klip yang viral</miring>",
-    "description": "Collaclips mempertemukan brand dengan clipper dan creator untuk menggerakkan campaign Bersama-sama. Dan pada setiap kolaborasi dan hasil akhirnya, semua bertemu di satu tempat",
+    "description": "Buzzsway mempertemukan brand dengan clipper dan creator untuk menggerakkan campaign Bersama-sama. Dan pada setiap kolaborasi dan hasil akhirnya, semua bertemu di satu tempat",
     "ctaCreator": "Saya Creator",
     "ctaClipper": "Saya Clipper",
     "hint": "Gerakkan kursor di atas titik-titik",
@@ -23,8 +23,11 @@
       { "value": 10, "suffix": " jt+", "label": "Tayangan klip" }
     ]
   },
+  "clients": {
+    "title": "Telah berkolaborasi dengan"
+  },
   "statement": {
-    "text": "Satu momen kecil bisa menjangkau ribuan orang. Collaclips mempertemukan mereka yang punya cerita dengan mereka yang tahu cara mengemasnya",
+    "text": "Satu momen kecil bisa menjangkau ribuan orang. Buzzsway mempertemukan mereka yang punya cerita dengan mereka yang tahu cara mengemasnya",
     "hint": "Arahkan kursor untuk menyorot"
   },
   "story": {
@@ -42,7 +45,7 @@
       {
         "label": "Bab 2",
         "title": "Clipper dan creator menjemputnya",
-        "text": "Setiap bahan yang masuk ke Collaclips tidak dibiarkan berlalu begitu saja. Para clipper dan creator menyimak tiap detiknya, berhenti pada titik yang paling mengena, lalu menjemput momen berharga itu untuk dibagikan ke lebih banyak orang",
+        "text": "Setiap bahan yang masuk ke Buzzsway tidak dibiarkan berlalu begitu saja. Para clipper dan creator menyimak tiap detiknya, berhenti pada titik yang paling mengena, lalu menjemput momen berharga itu untuk dibagikan ke lebih banyak orang",
         "meta": "Menit ke-47"
       },
       {
@@ -161,8 +164,8 @@
     "description": "Belum menemukan jawabanmu? Hubungi kami lewat kontak di bawah.",
     "items": [
       {
-        "q": "Apa itu Collaclips?",
-        "a": "Collaclips adalah platform yang mempertemukan brand dengan creator dan clipper. Setiap pihak memiliki peran yang jelas dan saling mendukung, memastikan tujuan komunikasi tercapai, kendali kreatif tetap terjaga, serta kontribusi tiap peran berjalan terukur."
+        "q": "Apa itu Buzzsway?",
+        "a": "Buzzsway adalah platform yang mempertemukan brand dengan creator dan clipper. Setiap pihak memiliki peran yang jelas dan saling mendukung, memastikan tujuan komunikasi tercapai, kendali kreatif tetap terjaga, serta kontribusi tiap peran berjalan terukur."
       },
       {
         "q": "Bagaimana cara memulai?",
@@ -170,7 +173,7 @@
       },
       {
         "q": "Bahan apa saja yang bisa dipotong?",
-        "a": "Video panjang seperti podcast, live stream, tutorial, dan konten edukasi yang dibagikan creator lewat Collaclips."
+        "a": "Video panjang seperti podcast, live stream, tutorial, dan konten edukasi yang dibagikan creator lewat Buzzsway."
       },
       {
         "q": "Apakah clipper harus berpengalaman?",
@@ -208,20 +211,20 @@
       {
         "id": "email",
         "label": "Email",
-        "value": "contact@collaclips.com",
-        "href": "mailto:contact@collaclips.com"
+        "value": "contact@buzzsway.com",
+        "href": "mailto:contact@buzzsway.com"
       },
       {
         "id": "whatsapp",
         "label": "WhatsApp",
         "value": "0857-1669-8700",
-        "href": "https://wa.me/6285716698700?text=Halo%20Collaclips%2C%20saya%20tertarik%20untuk%20berkolaborasi.%20Boleh%20minta%20info%20lebih%20lanjut%3F"
+        "href": "https://wa.me/6285716698700?text=Halo%20Buzzsway%2C%20saya%20tertarik%20untuk%20berkolaborasi.%20Boleh%20minta%20info%20lebih%20lanjut%3F"
       },
       {
         "id": "instagram",
         "label": "Instagram",
-        "value": "@collaclipscom",
-        "href": "https://www.instagram.com/collaclipscom?srtk=MTBjYXd3bTZ3dXJqYQ=="
+        "value": "@buzzswaycom",
+        "href": "https://www.instagram.com/buzzswaycom?srtk=MTBjYXd3bTZ3dXJqYQ=="
       }
     ],
     "copyLabel": "Salin",
@@ -258,7 +261,7 @@
     "tagline": "Platform yang mempertemukan brand dengan creator dan clipper untuk menjalankan campaign bersama-sama.",
     "navTitle": "Jelajahi",
     "contactTitle": "Kontak",
-    "copyright": "© {year} Collaclips. Semua hak dilindungi.",
+    "copyright": "© {year} Buzzsway. Semua hak dilindungi.",
     "backToTop": "Kembali ke atas"
   }
 }

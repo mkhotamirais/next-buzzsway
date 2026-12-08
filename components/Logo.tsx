@@ -9,7 +9,7 @@ type Props = {
 export default function Logo({ className, onClick }: Props) {
   return (
     <a href="#home" onClick={onClick} className={cn("text-fg", className)} aria-label="Collaclips">
-      COLLACLIPS
+      BUZZSWAY
     </a>
   );
 }
