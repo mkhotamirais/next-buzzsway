@@ -20,6 +20,7 @@ type Source = {
   category: string;
   duration: string;
   url: string;
+  bg?: string; // optional background image
 };
 
 export default function Clippers() {
@@ -116,19 +117,36 @@ export default function Clippers() {
                     href={item.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex h-full flex-col rounded-2xl border border-line bg-surface/40 p-5 outline-none transition-colors hover:border-white/20 hover:bg-surface focus-visible:ring-2 focus-visible:ring-brand"
+                    style={{ backgroundImage: item?.bg ? `url(${item.bg})` : undefined }}
+                    className={cn(
+                      `${item?.bg ? "bg-cover bg-center" : ""}`,
+                      // "group flex h-full flex-col rounded-2xl border border-line bg-surface/40 p-5 outline-none transition-colors hover:border-white/20 hover:bg-surface focus-visible:ring-2 focus-visible:ring-brand",
+                      "transition-colors group flex h-full flex-col rounded-2xl overflow-hidden focus-visible:ring-2 focus-visible:ring-brand",
+                      item?.bg
+                        ? ""
+                        : "border border-line outline-none bg-surface/40 hover:bg-surface group-hover:border-white/20",
+                    )}
                   >
-                    <div className="flex items-center justify-between text-xs text-muted">
-                      <span className="uppercase tracking-[0.15em]">{labelOf(item.category)}</span>
-                      <span className="font-mono tabular-nums">{item.duration}</span>
-                    </div>
-                    <h4 className="mt-4 line-clamp-2 font-display text-lg font-medium leading-snug">{item.title}</h4>
-                    <div className="mt-auto flex items-center justify-between pt-6 text-sm">
-                      <span className="text-muted">{item.creator}</span>
-                      <span className="inline-flex items-center gap-1 text-fg/80 transition-colors group-hover:text-fg">
-                        {t("sources.openLabel")}
-                        <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                      </span>
+                    <div
+                      className={cn(
+                        "p-5 transition-colors h-full",
+                        item?.bg
+                          ? "bg-linear-to-t from-black/90 to-black/70 group-hover:from-black/70 group-hover:to-black/50"
+                          : " ",
+                      )}
+                    >
+                      <div className="flex items-center justify-between text-xs text-muted">
+                        <span className="uppercase tracking-[0.15em]">{labelOf(item.category)}</span>
+                        <span className="font-mono tabular-nums">{item.duration}</span>
+                      </div>
+                      <h4 className="mt-4 line-clamp-2 font-display text-lg font-medium leading-snug">{item.title}</h4>
+                      <div className="mt-auto flex items-center justify-between pt-6 text-sm">
+                        <span className="text-muted">{item.creator}</span>
+                        <span className="inline-flex items-center gap-1 text-fg/80 transition-colors group-hover:text-fg">
+                          {t("sources.openLabel")}
+                          <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                        </span>
+                      </div>
                     </div>
                   </a>
                 </motion.li>

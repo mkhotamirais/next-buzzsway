@@ -88,53 +88,51 @@
       "openLabel": "Open source",
       "categories": [
         { "id": "all", "label": "All" },
-        { "id": "podcast", "label": "Podcast" },
+        { "id": "music", "label": "Music" },
         { "id": "gaming", "label": "Gaming" },
         { "id": "bisnis", "label": "Business" },
         { "id": "edukasi", "label": "Education" }
       ],
       "items": [
         {
-          "title": "A 2-hour chat with a startup founder",
-          "creator": "Raka Talks",
-          "category": "podcast",
-          "duration": "2:05:12",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_1"
+          "title": "Anggi Marito - Jarimu",
+          "creator": "MV Anggi Marito",
+          "category": "music",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_1",
+          "bg": "/images/bg-anggi-marito.jpeg"
         },
         {
           "title": "Ranked live gaming until sunrise",
           "creator": "Nadia Play",
           "category": "gaming",
           "duration": "3:40:08",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_2"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_2",
+          "bg": ""
         },
         {
           "title": "Selling online from zero",
           "creator": "Bisnis Santai",
           "category": "bisnis",
           "duration": "58:30",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_3"
-        },
-        {
-          "title": "Learn design in a single day",
-          "creator": "Dimas Belajar",
-          "category": "edukasi",
-          "duration": "1:12:45",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_4"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_3",
+          "bg": ""
         },
         {
           "title": "Horror podcast: stories from locals",
           "creator": "Malam Jumat",
           "category": "podcast",
           "duration": "1:30:00",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_5"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_5",
+          "bg": ""
         },
         {
           "title": "Community tournament, an exciting final",
           "creator": "Arena Kita",
           "category": "gaming",
           "duration": "2:15:20",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_6"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_6",
+          "bg": ""
         }
       ]
     }

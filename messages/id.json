@@ -100,42 +100,48 @@
           "creator": "Raka Talks",
           "category": "podcast",
           "duration": "2:05:12",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_1"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_1",
+          "bg": "/images/bg-anggi-marito.jpeg"
         },
         {
           "title": "Live gaming ranked sampai subuh",
           "creator": "Nadia Play",
           "category": "gaming",
           "duration": "3:40:08",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_2"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_2",
+          "bg": ""
         },
         {
           "title": "Strategi jualan online dari nol",
           "creator": "Bisnis Santai",
           "category": "bisnis",
           "duration": "58:30",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_3"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_3",
+          "bg": ""
         },
         {
           "title": "Belajar desain dalam sehari",
           "creator": "Dimas Belajar",
           "category": "edukasi",
           "duration": "1:12:45",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_4"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_4",
+          "bg": ""
         },
         {
           "title": "Podcast horor: cerita dari warga",
           "creator": "Malam Jumat",
           "category": "podcast",
           "duration": "1:30:00",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_5"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_5",
+          "bg": ""
         },
         {
           "title": "Turnamen komunitas, final yang seru",
           "creator": "Arena Kita",
           "category": "gaming",
           "duration": "2:15:20",
-          "url": "https://www.youtube.com/watch?v=GANTI_LINK_6"
+          "url": "https://www.youtube.com/watch?v=GANTI_LINK_6",
+          "bg": ""
         }
       ]
     }

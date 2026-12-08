@@ -16,7 +16,7 @@ export default function Logo({ className, onClick }: Props) {
         width={150}
         height={150}
         priority
-        className="h-7 w-auto object-contain opacity-80 transition hover:opacity-100 sm:h-9"
+        className="h-7 w-auto object-contain opacity-80 transition hover:opacity-100"
       />
     </a>
   );
