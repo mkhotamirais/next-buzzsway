@@ -128,14 +128,11 @@ export default function Clippers() {
                     )}
                   >
                     <div
-                      className={cn(
-                        "p-5 transition-colors h-full",
-                        item?.bg
-                          ? "bg-linear-to-t from-black/90 to-black/70 group-hover:from-black/70 group-hover:to-black/50"
-                          : " ",
-                      )}
+                      className={`p-5 transition-colors h-full ${item?.bg ? "bg-linear-to-t from-black/80 to-black/60 group-hover:from-black/60 group-hover:to-black/50" : ""}`}
                     >
-                      <div className="flex items-center justify-between text-xs text-muted">
+                      <div
+                        className={`flex items-center justify-between text-xs font-medium ${item?.bg ? "text-white/80" : "text-muted"}`}
+                      >
                         <span className="uppercase tracking-[0.15em]">{labelOf(item.category)}</span>
                         <span className="font-mono tabular-nums">{item.duration}</span>
                       </div>
