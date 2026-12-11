@@ -57,15 +57,29 @@ function Glyph({ index }: { index: number }) {
 }
 
 function LogoMark({ logo, index }: { logo: ClientLogo; index: number }) {
+  // if (logo.src) {
+  //   return (
+  //     <Image
+  //       src={logo.src}
+  //       alt={logo.name}
+  //       width={logo.width ?? 120}
+  //       height={32}
+  //       className="h-8 w-auto opacity-60 grayscale transition hover:opacity-100 hover:grayscale-0"
+  //     />
+  //   );
+  // }
+
   if (logo.src) {
     return (
-      <Image
-        src={logo.src}
-        alt={logo.name}
-        width={logo.width ?? 120}
-        height={32}
-        className="h-8 w-auto opacity-60 grayscale transition hover:opacity-100 hover:grayscale-0"
-      />
+      <div className="relative h-8" style={{ width: logo.width ?? 120 }}>
+        <Image
+          src={logo.src}
+          alt={logo.name}
+          fill
+          sizes={`${logo.width ?? 120}px`}
+          className="object-contain opacity-60 grayscale transition hover:opacity-100 hover:grayscale-0"
+        />
+      </div>
     );
   }
 
@@ -98,7 +112,7 @@ function LogoSet({
     <ul
       ref={listRef}
       aria-hidden={hidden || undefined}
-      className="flex min-w-[100vw] shrink-0 items-center justify-around"
+      className="flex min-w-screen shrink-0 items-center justify-around"
     >
       {logos.map((logo, i) => (
         <li key={logo.name} className="flex shrink-0 items-center px-8 sm:px-12">
