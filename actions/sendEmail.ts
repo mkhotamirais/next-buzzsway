@@ -19,10 +19,9 @@ export async function sendEmail(values: ContactValues) {
 
   try {
     const { data, error } = await resend.emails.send({
-      from: "Collaclips <contact@collaclips.com>",
-      to: ["contact@collaclips.com"],
+      from: "Buzzsway <contact@buzzsway.com>",
+      to: ["contact@buzzsway.com"],
       replyTo: senderEmail,
-      // replyTo: "halo@collaclps.com",
       subject: `Pesan kontak baru dari ${name}`,
       text: [`Nama: ${name}`, `Email: ${senderEmail}`, "", "Pesan:", message].join("\n"),
     });
