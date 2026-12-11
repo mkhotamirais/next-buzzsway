@@ -16,7 +16,8 @@ export default function Creators() {
   const figures = t.raw("figures") as Figure[];
 
   return (
-    <section id="creators" className="relative border-t border-line bg-bg py-24 text-fg sm:py-32">
+    // <section id="creators" className="relative border-t border-line bg-bg py-24 text-fg sm:py-32">
+    <section id="creators" className="relative bg-bg py-24 text-fg sm:py-32">
       <div className="mx-auto grid max-w-6xl 2xl:max-w-7xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-20">
         {/* angka */}
         <Reveal className="order-2 lg:order-1">

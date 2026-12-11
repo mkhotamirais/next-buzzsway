@@ -64,7 +64,8 @@ export default function Clippers() {
         </div>
 
         {/* bahan yang bisa dipotong */}
-        <div className="mt-24 border-t border-line pt-14">
+        {/* <div className="mt-24 border-t border-line pt-14"> */}
+        <div className="mt-24 pt-14">
           <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <Reveal>
               <h3 className="font-display text-2xl font-medium sm:text-3xl">{t("sources.title")}</h3>

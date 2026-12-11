@@ -30,20 +30,20 @@ export default function MagicBackground({ className, sparkles = true }: MagicBac
       <motion.div
         animate={reduce ? undefined : { x: [-40, 40, -40], y: [0, 30, 0] }}
         transition={{ duration: 20, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute -left-40 top-10 h-[640px] w-[640px] bg-[radial-gradient(closest-side,color-mix(in_oklab,var(--brand)_26%,transparent),transparent)]"
+        className="absolute -left-40 top-10 h-160 w-160 bg-[radial-gradient(closest-side,color-mix(in_oklab,var(--brand)_26%,transparent),transparent)]"
       />
       <motion.div
         animate={reduce ? undefined : { x: [40, -40, 40], y: [30, 0, 30] }}
         transition={{ duration: 24, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute -right-40 top-40 h-[640px] w-[640px] bg-[radial-gradient(closest-side,color-mix(in_oklab,var(--brand-2)_18%,transparent),transparent)]"
+        className="absolute -right-40 top-40 h-160 w-160 bg-[radial-gradient(closest-side,color-mix(in_oklab,var(--brand-2)_18%,transparent),transparent)]"
       />
 
-      <div className="absolute inset-0 opacity-[0.05] [background-image:repeating-linear-gradient(to_right,white_0,white_1px,transparent_1px,transparent_96px)] [mask-image:linear-gradient(to_bottom,transparent,black_30%,black_70%,transparent)]" />
+      {/* <div className="absolute inset-0 opacity-[0.05] bg-[repeating-linear-gradient(to_right,white_0,white_1px,transparent_1px,transparent_96px)] mask-[linear-gradient(to_bottom,transparent,black_30%,black_70%,transparent)]" /> */}
 
       {sparkles && <SparkleField density={22000} radius={110} />}
 
       <div className="absolute inset-0 opacity-[0.04] mix-blend-overlay" style={{ backgroundImage: GRAIN }} />
-      <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-bg to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-t from-bg to-transparent" />
     </div>
   );
 }
